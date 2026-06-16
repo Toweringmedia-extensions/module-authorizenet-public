@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-authorizenet",
+  "description": "Accept.js tokenization (PCI SAQ A-EP) with direct card fields (no iframe) Accept Hosted (PCI SAQ A) supported as an alternative hosted flow Apple Pay: server-side merchant validation, cert management via env.php, domain verification support Google Pay: native sheet UX + automatic gateway ID detection PayPal: processed through Authorize.Net\u2019s wallet integration Saved Cards: Authorize.Net Customer Profiles + opt-in save checkbox + saved card dropdown Webhooks: signed (HMAC-SHA512) endpoint + order history updates + event mapping for refunds/voids/chargebacks Security: encrypted API keys at rest, certs stored outside webroot, SSRF hardening, session transaction validation Modern stack: no Knockout dependencies, REST compatible, modular architecture",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/authorize-net",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/authorize-net",
+    "source": "https://github.com/Toweringmedia-extensions/module-authorizenet"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
